@@ -1,8 +1,0 @@
-# robots.txt for THIRANEX EduTech LLP (https://thiranex.org)
-User-agent: *
-Allow: /
-
-# Disallow any future private/admin paths if added
-Disallow: /cgi-bin/
-
-Sitemap: https://thiranex.org/sitemap.xml

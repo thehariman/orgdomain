@@ -1,0 +1,37 @@
+keyword,class,intent,target_page,est_volume,est_difficulty,priority,notes
+free internship with certificate,A primary / D conversion,commercial,/,NOT MEASURED,NOT MEASURED,1,Check Keyword Planner
+free internship for students,A primary,commercial,/,NOT MEASURED,NOT MEASURED,1,
+online internship for students,A primary,commercial,/online-internship-for-students.html,NOT MEASURED,NOT MEASURED,1,
+work from home internship,A primary,commercial,/online-internship-for-students.html,NOT MEASURED,NOT MEASURED,2,
+virtual internship for engineering students,B secondary,commercial,/online-internship-for-students.html,NOT MEASURED,NOT MEASURED,2,
+internship for freshers in India,B secondary,commercial,/,NOT MEASURED,NOT MEASURED,2,
+computer science internship,B secondary,commercial,/internship-for-cse-students.html,NOT MEASURED,NOT MEASURED,2,
+internship for CSE students,B secondary,commercial,/internship-for-cse-students.html,NOT MEASURED,NOT MEASURED,2,
+python internship for students,D conversion,transactional,/python-internship.html,NOT MEASURED,NOT MEASURED,2,
+AI ML internship for students,D conversion,transactional,/ai-ml-internship.html,NOT MEASURED,NOT MEASURED,2,
+full stack development internship,D conversion,transactional,/full-stack-development-internship.html,NOT MEASURED,NOT MEASURED,2,
+AICTE National Internship Portal,E AICTE,informational/navigational,/aicte-internship.html,NOT MEASURED,NOT MEASURED,1,Mostly navigational to the official portal; compete with guide intent
+AICTE internship,E AICTE,informational,/aicte-internship.html,NOT MEASURED,NOT MEASURED,1,Do not claim approval
+AICTE internship registration,E AICTE,informational,/aicte-internship-portal-student-guide.html,NOT MEASURED,NOT MEASURED,2,
+AICTE internship for engineering students,E AICTE,informational,/aicte-internship.html,NOT MEASURED,NOT MEASURED,2,
+AICTE internship 2026,E AICTE,informational,/aicte-internship.html,NOT MEASURED,NOT MEASURED,2,Update yearly
+AICTE internship eligibility,E AICTE / G question,informational,/aicte-internship.html,NOT MEASURED,NOT MEASURED,3,
+AICTE internship with certificate,E AICTE,informational,/aicte-internship.html,NOT MEASURED,NOT MEASURED,3,Certificate issuer is the employer
+how to apply for AICTE internship,G question,informational,/aicte-internship-portal-student-guide.html,NOT MEASURED,NOT MEASURED,2,
+how to find free internships in India,G question,informational,/how-to-find-free-internships-in-india.html,NOT MEASURED,NOT MEASURED,2,
+virtual vs offline internship,G question,informational,/virtual-vs-offline-internship.html,NOT MEASURED,NOT MEASURED,3,
+how to build resume through internships,G question,informational,/how-to-build-resume-through-internships.html,NOT MEASURED,NOT MEASURED,3,
+free internship in Tamil Nadu,F location,commercial,/internships-in-tamil-nadu.html,NOT MEASURED,NOT MEASURED,2,
+free internship in Chennai,F location,commercial,/internships-in-chennai.html,NOT MEASURED,NOT MEASURED,2,
+free internship in Coimbatore,F location,commercial,/internships-in-coimbatore.html,NOT MEASURED,NOT MEASURED,3,
+free internship in Madurai,F location,commercial,/internships-in-madurai.html,NOT MEASURED,NOT MEASURED,3,
+free internship in Trichy,F location,commercial,/internships-in-tiruchirappalli.html,NOT MEASURED,NOT MEASURED,3,
+free internship in Salem,F location,commercial,/internships-in-salem.html,NOT MEASURED,NOT MEASURED,3,
+free internship in Bengaluru,F location,commercial,/internships-in-bengaluru.html,NOT MEASURED,NOT MEASURED,2,
+free internship in Hyderabad,F location,commercial,/internships-in-hyderabad.html,NOT MEASURED,NOT MEASURED,2,
+free internship in Mumbai,F location,commercial,/internships-in-mumbai.html,NOT MEASURED,NOT MEASURED,2,
+free internship in Pune,F location,commercial,/internships-in-pune.html,NOT MEASURED,NOT MEASURED,2,
+free internship in Delhi,F location,commercial,/internships-in-delhi.html,NOT MEASURED,NOT MEASURED,2,
+free internship in Kerala,F location,commercial,/internships-in-kerala.html,NOT MEASURED,NOT MEASURED,3,
+AI internship for beginners 2026,H emerging,informational,future article,NOT MEASURED,NOT MEASURED,3,
+generative AI internship for students,H emerging,commercial,future article,NOT MEASURED,NOT MEASURED,3,

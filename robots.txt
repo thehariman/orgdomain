@@ -1,0 +1,6 @@
+# robots.txt for THIRANEX EduTech LLP
+User-agent: *
+Allow: /
+Disallow: /cgi-bin/
+
+Sitemap: https://thiranex.org/sitemap.xml

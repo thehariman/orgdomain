@@ -1,0 +1,17 @@
+cluster,example_queries,clicks,impressions,ctr_pct,target_page,action
+Brand (correct spelling),thiranex | thiranex internship | thiranex edutech llp | thiranex company,~8900,~11300,~79,/ (thiranex.in login/registration),Protect: keep homepage first for brand; add sitelinks-friendly pages (About/Contact)
+Brand misspellings,thrinex | thrinax | thiranx | tiranex | thirnex | thirenex | thiranax | thiranix | thianex | theranex,~560,~1000,~55,/,Added "also searched as" text + alternateName schema on homepage
+Login/registration,thiranex login | thiranex student login | thiranex internship login | thrinax login,~350,~390,~90,thiranex.in/student-login,Keep login page crawlable and titled "Thiranex Student Login"
+Trust ("real or fake"),thiranex internship is real or fake | thiranex internship fake or real | thiranex internship reviews,~75,~420,~18,/is-thiranex-internship-real-or-fake.html,NEW page created
+Company info,thiranex company | thiranex company location | thiranex company address | thiranex contact number | thiranex company chennai,~85,~340,~25,/contact.html,NEEDS YOUR INPUT: real address and phone to add (not invented)
+Core non-brand: free internship certificate,free internship with certificate | free internship certificate | free internship certificate online | internship certificate online free,~400,~6500,~6,/free-internship-with-certificate.html + /free-internship-certificate-online.html,Page created; improve CTR via title/description
+Core non-brand: online internship with certificate,online internship with certificate free | free online internship with certificate | online internship for students with certificate,~330,~6000,~5.5,/online-internship-for-students.html,Existing + title optimised
+Virtual internship,virtual internship with certificate free | free virtual internship with certificate,~120,~1200,~10,/virtual-internship-with-certificate-free.html,NEW page created
+"Government" internship,free government internship with certificate | free government internship work from home | government internship 2026,~50,~2300,~2,/aicte-internship.html,Low CTR. Do NOT claim government status. AICTE page explains portal vs government vs approval
+Short duration,free online internship with certificate 15 days | 1 month online internship | 1 week | 1 day | one day internship,~45,~700,~6,/online-internship-for-students.html,Only add if real durations are confirmed by you
+Stipend,free internship with stipend | online internship with stipend | paid internship,~15,~400,~4,n/a,Only target if stipend is actually offered; otherwise do not
+Student type,CSE | BCA | ECE | BTech | MCA | diploma | engineering | college students,~100,~2200,~5,/internship-for-cse-students.html + /internship-for-bca-students.html,BCA page created
+Domains,cyber security | data analyst | python | web development | full stack | AI,~45,~600,~7,domain landing pages,cyber-security and data-analyst pages created
+Locations,free internship in chennai | hyderabad | bangalore | pune | trichy,~12,~450,~3,/internships-in-{city}.html,Existing city pages
+Seasonal,winter internship 2026 | summer internship | internship december 2026,~8,~150,~5,future,Only if a real winter programme runs
+Competitor/other brands,intern circle | virtual works lab | swynex | rabtech | codealpha,~2,~350,~1,n/a,Ignore; do not target competitors' brands

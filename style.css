@@ -1760,3 +1760,22 @@ button {
 .seo-table{width:100%;border-collapse:collapse;margin:1rem 0}.seo-table th,.seo-table td{border:1px solid var(--border-subtle);padding:.65rem .8rem;text-align:left;vertical-align:top}.seo-table th{background:var(--bg-light)}
 .link-list{columns:2;column-gap:2rem;padding-left:1.1rem}.seo-nav{display:flex;gap:1.25rem;list-style:none;margin:0;padding:0}
 @media(max-width:700px){.link-list{columns:1}.seo-nav{display:none}}
+
+/* ---- Domain landing pages (added 2026-12-07) ---- */
+.meta-line{font-size:.88rem;color:var(--text-muted);margin:-.25rem 0 1rem}
+.quick-answer{background:var(--bg-light);border-left:4px solid var(--royal);padding:1rem 1.15rem;border-radius:var(--radius-sm);line-height:1.7}
+.toc{background:#fff;border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:1rem 1.25rem;margin:1.5rem 0}
+.toc ol{columns:2;column-gap:2rem;margin:.5rem 0 0;padding-left:1.2rem}.toc li{margin:.2rem 0}.toc a{color:var(--royal-hover)}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.roadmap li{margin:.6rem 0}
+.note-box{font-size:.92rem;line-height:1.65;color:var(--text-main);background:#F3F8F6;border:1px solid #D5E5DF;border-radius:var(--radius-sm);padding:.9rem 1.1rem}
+.small-print{font-size:.85rem;color:var(--text-muted)}
+details.qa{border:1px solid var(--border-subtle);border-radius:var(--radius-sm);padding:.15rem 1rem;margin:.6rem 0;background:#fff}
+details.qa summary{cursor:pointer;font-weight:600;padding:.7rem 0;line-height:1.5}
+details.qa[open] summary{color:var(--royal-hover)}
+details.qa p{margin:.2rem 0 .9rem}
+.domain-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.8rem;margin:1rem 0}
+.domain-tile{display:flex;flex-direction:column;gap:.25rem;padding:.9rem 1rem;border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:#fff;text-decoration:none;color:var(--text-main);transition:box-shadow .2s,transform .2s}
+.domain-tile:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}.domain-tile strong{color:var(--royal-hover)}.domain-tile span{font-size:.88rem;color:var(--text-muted);line-height:1.5}
+@media(max-width:700px){.toc ol{columns:1}}
+.table-wrap .seo-table{min-width:560px}

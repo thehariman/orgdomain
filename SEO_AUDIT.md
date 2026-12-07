@@ -66,3 +66,7 @@ Verifiable items to add: legal entity details (LLP number), registered address, 
 8. Set up 301s from old `/internships/*` paths if applicable.
 9. Week 1 to 4: watch impressions, queries and indexed counts; add content to pages that get impressions but low clicks.
 
+
+## 9. Domain pages added (2026-12-07)
+12 deep domain pages (2,300 to 2,900 words each, unique skills/tools/projects/interview Q&A/FAQ) generated from `_build/` (`node _build/build.js`; **do not deploy `_build/`**). Hub: `/internship-domains.html`. New: java, web-development, software-development, cloud-computing, ui-ux-design, digital-marketing. Rewritten from thin 250-word pages (same URLs): python, ai-ml, full-stack-development, data-analyst-internship-free, cyber-security-internship-free. Each has Article + BreadcrumbList + FAQPage JSON-LD, visible FAQ, TOC and links to sibling domains. Sitemap now 75 URLs; internal links added to home, guides and the CSE page. No Course/rating/AICTE-approval claims, no stipend/placement/duration promises.
+Still needs you: real student testimonials, confirmed programme durations per domain (then add to each `thiranexIntro`), a Search Console "Request indexing" for the hub and the 11 domain pages, and measured search volumes in `keyword_map.csv`.
